@@ -8,7 +8,7 @@ AutoLauncher interface|![icon](https://github.com/ElDonad/CCGalacticraftAddons/w
 
 ### Auto launcher functions (accessible from computer attached to it): 
 * **setDestination *(integer newFrequency)* :** Sets the destination frequency of the attached launch controller.
-* **setLaunchState *(string newState)* :** Set the launch state of the rocket, among the values : "10sec", "30sec", "1min", "redstonePowered". Effectively changing the value in the dropdown menu of the launch controller's GUI.
+* **setLaunchState *(string newState)* :** Set the launch state of the rocket, among the values : "instant" "10sec", "30sec", "1min", "redstonePowered". Effectively changing the value in the dropdown menu of the launch controller's GUI.
 
 
 
