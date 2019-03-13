@@ -10,6 +10,8 @@ AutoLauncher interface|![icon](https://github.com/ElDonad/CCGalacticraftAddons/w
 * **setDestination *(integer newFrequency)* :** Sets the destination frequency of the attached launch controller.
 * **setLaunchState *(string newState)* :** Set the launch state of the rocket, among the values : "instant" "10sec", "30sec", "1min", "redstonePowered". Effectively changing the value in the dropdown menu of the launch controller's GUI.
 
+A typical setup for this bloc : ![screenshot](ressources/screenshots/autoLauncherInterface_typical-setup.png)
+
 
 
 
