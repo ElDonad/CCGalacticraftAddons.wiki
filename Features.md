@@ -2,12 +2,15 @@ This is the page where all the blocs, machines and extensions will be listed and
 
 ## Blocs:
 
-Name|icon|function
-----|----|---------
-AutoLauncher interface|![icon](https://github.com/ElDonad/CCGalacticraftAddons/wiki/ressources/icons/blocks/autoLauncherInterfaceBlock.png)|A block that add compatibility between a computer and a [launch controller](https://wiki.micdoodle8.com/wiki/Launch_Controller). Place it next to a launch controller and a computer, and do a `peripheral.wrap(side)` to access his functions. See [functions list](#auto-launcher-functions-accessible-from-computer-attached-to-it) for more details.
+Name|icon|craft|function
+----|----|-----|--------
+AutoLauncher interface|![icon](https://github.com/ElDonad/CCGalacticraftAddons/wiki/ressources/icons/blocks/autoLauncherInterfaceBlock.png)|![icon](https://github.com/ElDonad/CCGalacticraftAddons/wiki/ressources/recipes/autoLauncherInterface.png)|A block that add compatibility between a computer and a [launch controller](https://wiki.micdoodle8.com/wiki/Launch_Controller). Place it next to a launch controller and a computer, and do a `peripheral.wrap(side)` to access his functions. See [functions list](#auto-launcher-functions-accessible-from-computer-attached-to-it) for more details.
 
 ### Auto launcher functions (accessible from computer attached to it): 
-* **setDestinationFrequency *(newFrequency)* :** Sets the destination frequency of the attached launch controller.
+* **setDestination *(integer newFrequency)* :** Sets the destination frequency of the attached launch controller.
+* **setLaunchState *(string newState)* :** Set the launch state of the rocket, among the values : "instant" "10sec", "30sec", "1min", "redstonePowered". Effectively changing the value in the dropdown menu of the launch controller's GUI.
+
+
 
 
 
